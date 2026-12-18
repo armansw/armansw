@@ -15,7 +15,7 @@
 
 **Two-time CTO / Lead Architect** and **Founder of two crypto-fintech businesses**, building production systems since **2017** across **crypto fintech, quantitative trading, blockchain infrastructure, frontier AI inference, streaming platforms, and full-stack architecture**.
 
-**M.S. (2023) & B.S. (2021) in Computer Science** from the **Moscow Institute of Physics and Technology (MIPT)**. Has hired, mentored, and led engineering teams of up to **12** across **New York, Vilnius, Paris, Munich, Los Angeles, and Yerevan**. Active in crypto perpetual futures with own capital since 2021. Speaks **English & Russian**.
+**M.S. (2023) & B.S. (2021) in Computer Science** from the **Moscow Institute of Physics and Technology (MIPT)**. Has hired, mentored, and led engineering teams of up to **50** across **New York, Vilnius, Paris, Munich, Los Angeles, and Yerevan**. Active in crypto perpetual futures with own capital since 2021. Speaks **English & Russian**.
 
 ---
 
@@ -25,7 +25,7 @@
 |---|---|---|---|
 | **Founder** | **[BlackSwan Terminal](https://blackswanterminal.xyz/)** | 2026 – Present | Crypto market-data &amp; research platform covering **~1,300 perpetual futures** (Binance, Bybit, Hyperliquid) with **29 MCP analytics tools** for AI agents. Held-out Strategy Lab: two strategies trade live on prop firm accounts (**+57.5% &amp; +22.5% OOS**, Sharpe **1.42 / 1.43**, max DD **5.2% / 1.8%**). |
 | **Founder** | **[FlowTC](https://flowtc.xyz/)** | 2025 – Present | Automated **OTC crypto exchange** for institutions &amp; private brokers. Multi-venue order-book aggregation with best-rate locking, escrow, and automatic hedging. Negotiated white-label licensing &amp; JV terms with a brokerage partner. |
-| **CTO / Lead Architect** | **Wolfe Worldwide** · New York | 2024 – 2026 | Onboarded **$500K+** into Solana LP-mining DeFi strategies. Led teams up to **12**; instituted code review &amp; unit-test release gates; transitioned the org to **AI-agent workflows with Claude Code**. |
+| **CTO / Lead Architect** | **Wolfe Worldwide** · New York | 2024 – 2026 | Onboarded **$500K+** into Solana LP-mining DeFi strategies. Led teams up to **50**; instituted code review &amp; unit-test release gates; transitioned the org to **AI-agent workflows with Claude Code**. |
 | **CTO / Lead Architect** | **Dokdo UAB** · Vilnius | 2023 – 2024 | Launched **Solar Cards** (Wikipay integration) &amp; **Solar Mobile Wallet**. Integrated payment, wallet &amp; exchange providers on systems handling **~1M transactions/min** across Solana, Ethereum &amp; Solar. |
 | **Lead Blockchain Engineer** | **Superlocal** · Venice | 2022 – 2023 | Designed `LOCAL` token &amp; NFTs on Solana and authored the crypto-economics white paper, tuned with offline **adversarial simulations (up to 49% bad actors)** and tracked against live metrics. |
 | **Full Stack &amp; Blockchain Team Lead** | **Serenity Shield** · Paris | 2022 | Built the **Solana ↔ Secret Network cross-chain bridge** as an **idempotent, event-sourced state machine** (zero lost or doubled transfers), plus ETH↔SOL NFT contracts &amp; security reviews. |
