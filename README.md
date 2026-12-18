@@ -13,15 +13,27 @@
 
 ### Focus
 
-I engineer **resource-constrained frontier AI infrastructure, low-level numerical solvers, and multi-agent control planes** — taking workloads that normally demand H100 clusters or heavyweight runtimes and making them fast, exact, and self-contained on consumer hardware.
+I engineer **frontier AI inference infrastructure, high-frequency trading systems, streaming platforms, RAG pipelines, and autonomous multi-agent control planes** — taking ambitious ideas from zero-level kernels all the way to live production products.
 
 - **GPU Inference & Quantized MoE Runtimes:** Unlocked fused Triton kernels (`rtr0p5`, `rtr2`, `rtr4`, `lm6`, FP8) on Ada Lovelace (`SM 8.9`), designed 3-tier `VRAM → Pinned Host RAM → NVMe SSD` streaming + chunked DSpark speculative decoding + exact algebraic weight-orthogonalized abliteration (`< 2 MB` cartridges, zero re-quantization loss).
-- **Autonomous Multi-AI Systems:** Built **Virelia**, a zero-dependency Node.js + frameless GTK3/WebKit2 desktop app, PWA, and Telegram Mini App unifying local uncensored GPU models with Claude Code, Codex CLI, Grok Build, Antigravity, and SSH server fleets.
+- **Production Products Shipped:** Built **Black Swan Terminal** (HFT & algorithmic trading infrastructure / strategy mining), **ReelRuby** (scalable video streaming platform), **flowtc.xyz**, and production **AI / RAG** knowledge & automation systems.
+- **Autonomous Multi-AI Systems:** Built **Virelia**, a zero-dependency Node.js + frameless GTK3/WebKit2 desktop app, React Native mobile app (`.apk`), macOS desktop app (`.dmg`), and Telegram Mini App unifying local uncensored GPU models with Claude Code, Codex CLI, Grok Build, Antigravity, and SSH server fleets.
 - **Numerical & Memory-Bounded Systems:** Zero-dependency Rust scientific computing (Cholesky + optimal-knot clamped B-splines at `< 1e-11` reference error) and hard-memory-capped streaming security scanners (`500 MB+` JSON payloads parsed under a `150 MB` RAM ceiling).
 
 ---
 
-### Flagship Engineering
+### Shipped Products & Production Systems
+
+| Product | Domain | What I Built |
+|---|---|---|
+| **Black Swan Terminal** | `HFT · Algo Trading · Quant` | Low-latency algorithmic trading infrastructure, automated strategy mining, real-time execution analytics, and risk controls. |
+| **ReelRuby** | `Streaming · High-Scale Web` | End-to-end streaming media platform engineered for smooth multi-instance playback, horizontal load balancing, and production reliability. |
+| **AI / RAG Pipelines** | `LLMs · Retrieval · Agents` | Production Retrieval-Augmented Generation, semantic search, tool-calling agent workflows, and private on-premise LLM deployments. |
+| **[flowtc.xyz](https://flowtc.xyz/) & [armstep.com](https://armstep.com/)** | `Full-Stack · Product` | Live web products built end-to-end across backend APIs, real-time UI, infra deployment, and security hardening. |
+
+---
+
+### Flagship Open-Source Engineering
 
 <table>
   <tr>
@@ -60,9 +72,10 @@ I engineer **resource-constrained frontier AI infrastructure, low-level numerica
 
 | Domain | Core Technologies |
 |---|---|
-| **AI Inference & ML Systems** | PyTorch · Triton (CUDA SM 8.9+) · MoE Quantization (`rtr0p5/2/4`, FP8/MXFP4) · Speculative Decoding · Activation Orthogonalization (Abliteration) |
+| **AI Inference & ML Systems** | PyTorch · Triton (CUDA SM 8.9+) · MoE Quantization (`rtr0p5/2/4`, FP8/MXFP4) · Speculative Decoding · Abliteration · RAG & Vector Search |
+| **Quant, Trading & Streaming** | HFT / Algorithmic Trading · Strategy Mining · Low-Latency Event Streams · Real-Time Video Streaming · Load Balancing |
 | **Systems & Backend** | Rust · C++ · Python · TypeScript / Node.js · Linux / systemd · NVMe `preadv` / DMA · GraphQL · REST · SSE |
-| **Desktop, Web & Agents** | GTK3 / WebKit2 · Vanilla ES Modules · PWA · Telegram Mini Apps · MCP · Multi-Agent Orchestration · SSH Automation |
+| **Desktop, Mobile & Agents** | React Native (Expo) · Electron · GTK3 / WebKit2 · PWA · Telegram Mini Apps · MCP · Multi-Agent Orchestration · SSH Automation |
 | **Security & Web3** | Trivy · AES-256-GCM · `ed25519` · Solidity · Hardhat · On-Chain Analytics |
 
 ---
